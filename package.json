@@ -46,7 +46,8 @@
   "author": "Grafana Labs <team@grafana.com> (https://grafana.com)",
   "license": "Apache-2.0",
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "npm": ">=11.16.0"
   },
   "peerDependencies": {
     "@grafana/plugin-ui": ">=0.14.0"
@@ -119,5 +120,12 @@
       "js-cookie": "3.0.8"
     }
   },
-  "packageManager": "npm@11.5.1"
+  "packageManager": "npm@11.21.3",
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=11.16.0",
+      "onFail": "error"
+    }
+  }
 }

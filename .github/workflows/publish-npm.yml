@@ -47,11 +47,7 @@ jobs:
         with:
           node-version-file: '.nvmrc'
           registry-url: 'https://registry.npmjs.org'
-
-      - name: Install npm version ^11.5.1 # npm trusted publishing requires version ^11.5.1
-        if: steps.version_check.outputs.changed == 'true'
-        run: npm install -g npm@^11.5.1
-
+          package-manager-cache: false
 
       - name: Install dependencies
         if: steps.version_check.outputs.changed == 'true'
@@ -72,6 +68,7 @@ jobs:
           node-version-file: '.nvmrc'
           registry-url: 'https://npm.pkg.github.com'
           scope: '@grafana'
+          package-manager-cache: false
 
       - name: Publish package to Github Packages
         if: steps.version_check.outputs.changed == 'true'
