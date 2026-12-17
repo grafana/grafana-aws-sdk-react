@@ -118,5 +118,6 @@
     "react-use": {
       "js-cookie": "3.0.8"
     }
-  }
+  },
+  "packageManager": "npm@11.5.1"
 }
